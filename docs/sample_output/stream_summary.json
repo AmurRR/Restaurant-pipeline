@@ -1,0 +1,452 @@
+{
+  "orders": 1378,
+  "revenue": 26609.5,
+  "mae": 7.813,
+  "rmse": 11.459,
+  "baseline_mae": 12.955,
+  "high_value_orders": 90,
+  "micro_batches": 21,
+  "avg_rows_per_second": 6.8,
+  "revenue_by_category": [
+    {
+      "category": "Main Dishes",
+      "orders": 256,
+      "revenue": 11874.0
+    },
+    {
+      "category": "Starters",
+      "orders": 270,
+      "revenue": 4613.0
+    },
+    {
+      "category": "Desserts",
+      "orders": 265,
+      "revenue": 4317.0
+    },
+    {
+      "category": "Side Dishes",
+      "orders": 285,
+      "revenue": 3768.0
+    },
+    {
+      "category": "Drinks",
+      "orders": 302,
+      "revenue": 2037.5
+    }
+  ],
+  "revenue_by_day": [
+    {
+      "day": "2023-11-01",
+      "orders": 27,
+      "revenue": 671.5
+    },
+    {
+      "day": "2023-11-02",
+      "orders": 17,
+      "revenue": 227.0
+    },
+    {
+      "day": "2023-11-03",
+      "orders": 16,
+      "revenue": 328.0
+    },
+    {
+      "day": "2023-11-04",
+      "orders": 23,
+      "revenue": 435.5
+    },
+    {
+      "day": "2023-11-05",
+      "orders": 17,
+      "revenue": 263.5
+    },
+    {
+      "day": "2023-11-06",
+      "orders": 18,
+      "revenue": 351.0
+    },
+    {
+      "day": "2023-11-07",
+      "orders": 29,
+      "revenue": 468.0
+    },
+    {
+      "day": "2023-11-08",
+      "orders": 28,
+      "revenue": 397.5
+    },
+    {
+      "day": "2023-11-09",
+      "orders": 24,
+      "revenue": 410.0
+    },
+    {
+      "day": "2023-11-10",
+      "orders": 22,
+      "revenue": 466.0
+    },
+    {
+      "day": "2023-11-11",
+      "orders": 18,
+      "revenue": 319.5
+    },
+    {
+      "day": "2023-11-12",
+      "orders": 20,
+      "revenue": 287.5
+    },
+    {
+      "day": "2023-11-13",
+      "orders": 23,
+      "revenue": 413.5
+    },
+    {
+      "day": "2023-11-14",
+      "orders": 27,
+      "revenue": 507.0
+    },
+    {
+      "day": "2023-11-15",
+      "orders": 21,
+      "revenue": 351.0
+    },
+    {
+      "day": "2023-11-16",
+      "orders": 17,
+      "revenue": 406.5
+    },
+    {
+      "day": "2023-11-17",
+      "orders": 31,
+      "revenue": 503.0
+    },
+    {
+      "day": "2023-11-18",
+      "orders": 24,
+      "revenue": 501.0
+    },
+    {
+      "day": "2023-11-19",
+      "orders": 26,
+      "revenue": 421.0
+    },
+    {
+      "day": "2023-11-20",
+      "orders": 20,
+      "revenue": 504.0
+    },
+    {
+      "day": "2023-11-21",
+      "orders": 18,
+      "revenue": 353.0
+    },
+    {
+      "day": "2023-11-22",
+      "orders": 23,
+      "revenue": 505.5
+    },
+    {
+      "day": "2023-11-23",
+      "orders": 19,
+      "revenue": 454.0
+    },
+    {
+      "day": "2023-11-24",
+      "orders": 22,
+      "revenue": 405.5
+    },
+    {
+      "day": "2023-11-25",
+      "orders": 41,
+      "revenue": 999.5
+    },
+    {
+      "day": "2023-11-26",
+      "orders": 26,
+      "revenue": 515.5
+    },
+    {
+      "day": "2023-11-27",
+      "orders": 18,
+      "revenue": 382.0
+    },
+    {
+      "day": "2023-11-28",
+      "orders": 18,
+      "revenue": 302.0
+    },
+    {
+      "day": "2023-11-29",
+      "orders": 21,
+      "revenue": 364.0
+    },
+    {
+      "day": "2023-11-30",
+      "orders": 20,
+      "revenue": 367.0
+    },
+    {
+      "day": "2023-12-01",
+      "orders": 20,
+      "revenue": 499.0
+    },
+    {
+      "day": "2023-12-02",
+      "orders": 26,
+      "revenue": 584.0
+    },
+    {
+      "day": "2023-12-03",
+      "orders": 18,
+      "revenue": 286.5
+    },
+    {
+      "day": "2023-12-04",
+      "orders": 16,
+      "revenue": 339.0
+    },
+    {
+      "day": "2023-12-05",
+      "orders": 19,
+      "revenue": 245.5
+    },
+    {
+      "day": "2023-12-06",
+      "orders": 25,
+      "revenue": 343.5
+    },
+    {
+      "day": "2023-12-07",
+      "orders": 25,
+      "revenue": 490.5
+    },
+    {
+      "day": "2023-12-08",
+      "orders": 27,
+      "revenue": 485.0
+    },
+    {
+      "day": "2023-12-09",
+      "orders": 18,
+      "revenue": 282.0
+    },
+    {
+      "day": "2023-12-10",
+      "orders": 15,
+      "revenue": 294.0
+    },
+    {
+      "day": "2023-12-11",
+      "orders": 28,
+      "revenue": 653.0
+    },
+    {
+      "day": "2023-12-12",
+      "orders": 18,
+      "revenue": 364.5
+    },
+    {
+      "day": "2023-12-13",
+      "orders": 30,
+      "revenue": 399.0
+    },
+    {
+      "day": "2023-12-14",
+      "orders": 17,
+      "revenue": 271.0
+    },
+    {
+      "day": "2023-12-15",
+      "orders": 22,
+      "revenue": 465.0
+    },
+    {
+      "day": "2023-12-16",
+      "orders": 19,
+      "revenue": 358.5
+    },
+    {
+      "day": "2023-12-17",
+      "orders": 20,
+      "revenue": 299.0
+    },
+    {
+      "day": "2023-12-18",
+      "orders": 21,
+      "revenue": 571.5
+    },
+    {
+      "day": "2023-12-19",
+      "orders": 25,
+      "revenue": 638.0
+    },
+    {
+      "day": "2023-12-20",
+      "orders": 23,
+      "revenue": 415.0
+    },
+    {
+      "day": "2023-12-21",
+      "orders": 26,
+      "revenue": 578.0
+    },
+    {
+      "day": "2023-12-22",
+      "orders": 33,
+      "revenue": 771.0
+    },
+    {
+      "day": "2023-12-23",
+      "orders": 28,
+      "revenue": 645.0
+    },
+    {
+      "day": "2023-12-24",
+      "orders": 18,
+      "revenue": 296.5
+    },
+    {
+      "day": "2023-12-25",
+      "orders": 21,
+      "revenue": 323.5
+    },
+    {
+      "day": "2023-12-26",
+      "orders": 26,
+      "revenue": 619.0
+    },
+    {
+      "day": "2023-12-27",
+      "orders": 26,
+      "revenue": 675.0
+    },
+    {
+      "day": "2023-12-28",
+      "orders": 21,
+      "revenue": 437.5
+    },
+    {
+      "day": "2023-12-29",
+      "orders": 27,
+      "revenue": 454.0
+    },
+    {
+      "day": "2023-12-30",
+      "orders": 19,
+      "revenue": 308.0
+    },
+    {
+      "day": "2023-12-31",
+      "orders": 27,
+      "revenue": 338.5
+    }
+  ],
+  "top_items": [
+    {
+      "category": "Main Dishes",
+      "item": "Grilled Chicken",
+      "orders": 59,
+      "revenue": 2910.0
+    },
+    {
+      "category": "Main Dishes",
+      "item": "Steak",
+      "orders": 43,
+      "revenue": 2540.0
+    },
+    {
+      "category": "Main Dishes",
+      "item": "Pasta Alfredo",
+      "orders": 71,
+      "revenue": 2460.0
+    },
+    {
+      "category": "Main Dishes",
+      "item": "Salmon",
+      "orders": 40,
+      "revenue": 2214.0
+    },
+    {
+      "category": "Main Dishes",
+      "item": "Vegetarian Platter",
+      "orders": 43,
+      "revenue": 1750.0
+    },
+    {
+      "category": "Desserts",
+      "item": "Ice Cream",
+      "orders": 86,
+      "revenue": 1180.0
+    },
+    {
+      "category": "Starters",
+      "item": "Chicken Melt",
+      "orders": 48,
+      "revenue": 1144.0
+    },
+    {
+      "category": "Side Dishes",
+      "item": "Grilled Vegetables",
+      "orders": 63,
+      "revenue": 1035.0
+    },
+    {
+      "category": "Side Dishes",
+      "item": "Side Salad",
+      "orders": 95,
+      "revenue": 969.0
+    },
+    {
+      "category": "Desserts",
+      "item": "Cheesecake",
+      "orders": 42,
+      "revenue": 959.0
+    }
+  ],
+  "biggest_orders": [
+    {
+      "order_id": "ORD_193138",
+      "order_date": "2023-12-19",
+      "item": "Steak",
+      "quantity": 5.0,
+      "order_total": 100.0,
+      "predicted_total": 61.48
+    },
+    {
+      "order_id": "ORD_449604",
+      "order_date": "2023-12-27",
+      "item": "Steak",
+      "quantity": 5.0,
+      "order_total": 100.0,
+      "predicted_total": 61.12
+    },
+    {
+      "order_id": "ORD_993511",
+      "order_date": "2023-12-10",
+      "item": "Steak",
+      "quantity": 5.0,
+      "order_total": 100.0,
+      "predicted_total": 61.44
+    },
+    {
+      "order_id": "ORD_782900",
+      "order_date": "2023-12-27",
+      "item": "Steak",
+      "quantity": 5.0,
+      "order_total": 100.0,
+      "predicted_total": 60.67
+    },
+    {
+      "order_id": "ORD_318015",
+      "order_date": "2023-11-30",
+      "item": "Steak",
+      "quantity": 5.0,
+      "order_total": 100.0,
+      "predicted_total": 60.89
+    }
+  ],
+  "stream_period": [
+    "2023-11-01",
+    "2023-12-31"
+  ]
+}

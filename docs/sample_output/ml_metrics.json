@@ -1,0 +1,72 @@
+{
+  "problem": "predict order_total before the quantity is known",
+  "label": "order_total",
+  "features": [
+    "price",
+    "is_weekend",
+    "category",
+    "item",
+    "payment_method",
+    "day_of_week",
+    "month"
+  ],
+  "train_rows": 12685,
+  "test_rows": 3041,
+  "train_mean": 19.959400867165943,
+  "results": {
+    "Baseline (always the mean)": {
+      "rmse": 19.073,
+      "mae": 13.4367,
+      "r2": -0.0
+    },
+    "Linear Regression": {
+      "rmse": 11.644,
+      "mae": 8.0617,
+      "r2": 0.6273
+    },
+    "Random Forest (20 trees)": {
+      "rmse": 11.7064,
+      "mae": 8.1305,
+      "r2": 0.6233
+    },
+    "Random Forest (tuned, CV)": {
+      "rmse": 11.7165,
+      "mae": 8.1262,
+      "r2": 0.6226
+    }
+  },
+  "best_model": "Linear Regression",
+  "best_rf_params": {
+    "maxDepth": 6,
+    "numTrees": 40
+  },
+  "cv_avg_rmse_per_setting": [
+    11.6742,
+    11.6407,
+    11.5882,
+    11.5762,
+    11.6649,
+    11.6386
+  ],
+  "example_predictions": [
+    {
+      "category": "Main Dishes",
+      "item": "Steak",
+      "price": 20.0,
+      "predicted_order_total": 60.91
+    },
+    {
+      "category": "Drinks",
+      "item": "Water",
+      "price": 1.0,
+      "predicted_order_total": 3.43
+    },
+    {
+      "category": "Desserts",
+      "item": "Ice Cream",
+      "price": 5.0,
+      "predicted_order_total": 14.53
+    }
+  ],
+  "seconds": 127.8
+}

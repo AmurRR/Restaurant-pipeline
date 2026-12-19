@@ -1,0 +1,7 @@
+output/
+__pycache__/
+*.pyc
+.venv/
+airflow_home/
+spark-warehouse/
+metastore_db/
